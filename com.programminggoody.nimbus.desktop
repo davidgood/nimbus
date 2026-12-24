@@ -1,0 +1,21 @@
+[Desktop Entry]
+Name=Nimbus
+Name[ar]=سحاب
+Name[ca]=Núvol
+Name[cs]=Mrak
+Name[de]=Wolke
+Name[eo]=Nubo
+Name[es]=Nube
+Name[fr]=Nuage
+Name[he]=עָנָן
+Name[it]=Nuvola
+Name[nl]=Wolk
+Name[pt_BR]=Nuvem
+Name[ro]=Nor
+Name[ru]=Облако
+Name[zh]=云
+Exec=nimbus
+Icon=kde
+Type=Application
+Terminal=false
+Categories=Utility

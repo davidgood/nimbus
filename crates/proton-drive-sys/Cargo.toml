@@ -1,0 +1,8 @@
+[package]
+name = "proton-drive-sys"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Raw FFI bindings to the Proton Drive native SDK"
+links = "proton_drive_sdk"
+publish = false

@@ -36,7 +36,7 @@ unsafe extern "C" {
 }
 
 /*
-Simple proof-of-life test
+Simple SDK proof-of-life test
 */
 #[cfg(test)]
 mod tests {

@@ -2,13 +2,11 @@ use protobuf_codegen::CodeGen;
 
 fn main() {
     CodeGen::new()
-        .input("proton.drive.sdk.proto")
+        .input("proton_drive_sdk.proto")
         .include("proto")
-        .dependency(
-            protobuf_well_known_types::get_dependency(
-                "protobuf_well_known_types",
-            ),
-        )
+        .dependency(protobuf_well_known_types::get_dependency(
+            "protobuf_well_known_types",
+        ))
         .generate_and_compile()
         .expect("Failed to generate Proton Drive protobuf bindings");
 }
